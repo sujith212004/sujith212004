@@ -60,7 +60,7 @@ final sujith = Developer(
 <img src="./assets/h-experience.svg" width="100%" alt="02 Experience"/>
 
 <p align="center">
-  <img src="./assets/experience.svg" width="100%" alt="Mobile Application Developer at Saveyoo (current, full-time) and MERN Stack Developer Intern at Shristi Innovative"/>
+  <img src="./assets/experience.svg" width="100%" alt="Mobile Application Developer at Saveyoo (current, full-time) and Software Developer at DigiMabble"/>
 </p>
 
 <details open>
@@ -72,6 +72,18 @@ final sujith = Developer(
 - Investigate app errors, API issues and **data-sync problems** through debugging and troubleshooting.
 - Build **real-time communication** features and manage the app lifecycle.
 - Work closely with designers and engineers to ship features.
+
+</details>
+
+<details>
+<summary><b>Software Developer · DigiMabble</b> &nbsp;<code>Apr 2026</code></summary>
+<br/>
+
+- Developed **cross-platform mobile apps in Flutter** for Android and iOS.
+- Integrated **REST APIs** and cloud-based backend services.
+- Investigated application errors, API issues and **data-sync problems** through debugging.
+- Worked with **real-time communication** technologies and application lifecycle management.
+- Collaborated with designers and developers to deliver features.
 
 </details>
 

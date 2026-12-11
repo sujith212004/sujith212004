@@ -293,14 +293,14 @@ def exp_card(x, now, kind, role, org, dates, tags):
 
 EW, EH = 1200, 280
 experience = f"""
-<svg xmlns="http://www.w3.org/2000/svg" width="{EW}" height="{EH}" viewBox="0 0 {EW} {EH}" role="img" aria-label="Experience: {JOB_TITLE} at {COMPANY} (current, full-time); MERN Stack Developer Intern at Shristi Innovative">
+<svg xmlns="http://www.w3.org/2000/svg" width="{EW}" height="{EH}" viewBox="0 0 {EW} {EH}" role="img" aria-label="Experience: {JOB_TITLE} at {COMPANY} (current, full-time); Software Developer at DigiMabble">
   <defs>{defs_common()}
     <clipPath id="c"><rect width="{EW}" height="{EH}" rx="30"/></clipPath>
   </defs>
   <g clip-path="url(#c)">
     {canvas(EW, EH, 2)}
     {exp_card(24, True, "NOW · FULL-TIME", JOB_TITLE, COMPANY, JOB_DATES, ["Flutter", "Dart", "REST APIs", "WebRTC", "Firebase"])}
-    {exp_card(616, False, "INTERNSHIP", "MERN Stack Developer Intern", "Shristi Innovative", "Jan 2025 — Mar 2026", ["React.js", "Node.js", "Express", "MongoDB"])}
+    {exp_card(616, False, "PREVIOUS", "Software Developer", "DigiMabble", "Apr 2026", ["Flutter", "REST APIs", "WebRTC", "Debugging"])}
     <path id="hop" d="M 616 140 L 584 140" fill="none"/>
     <circle cx="600" cy="140" r="14" fill="{BG}" stroke="{LINE}"/>
     <path d="M 605 134 L 597 140 L 605 146" fill="none" stroke="{C}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
