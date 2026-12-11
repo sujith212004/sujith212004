@@ -60,7 +60,7 @@ final sujith = Developer(
 <img src="./assets/h-experience.svg" width="100%" alt="02 Experience"/>
 
 <p align="center">
-  <img src="./assets/experience.svg" width="100%" alt="Mobile Application Developer at Saveyoo (current, full-time) and Software Developer at DigiMabble"/>
+  <img src="./assets/experience.svg?v=2" width="100%" alt="Mobile Application Developer at Saveyoo (current, full-time) and Software Developer at DigiMabble"/>
 </p>
 
 <details open>
