@@ -48,7 +48,7 @@ final sujith = Developer(
   data:    ['MongoDB', 'PostgreSQL',
             'Firebase'],
 
-  education: 'B.E. CSE · CGPA 8.2',
+  education: 'B.E. CSE · CGPA 7.94',
 );
 ```
 
