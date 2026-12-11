@@ -261,11 +261,12 @@ def section(num, title, sub, fname):
 for args in [
     ("01", "About Me", "who I am", "h-about.svg"),
     ("02", "Experience", "where I've worked", "h-experience.svg"),
-    ("03", "Tech Stack", "the tools I reach for every day", "h-stack.svg"),
-    ("04", "Featured Projects", "things I've built and shipped", "h-projects.svg"),
-    ("05", "Education & Certifications", "foundations and continuous learning", "h-education.svg"),
-    ("06", "GitHub Analytics", "my activity on GitHub", "h-stats.svg"),
-    ("07", "Let's Connect", "always happy to talk tech", "h-connect.svg"),
+    ("03", "Awards", "recognition along the way", "h-awards.svg"),
+    ("04", "Tech Stack", "the tools I reach for every day", "h-stack.svg"),
+    ("05", "Featured Projects", "things I've built and shipped", "h-projects.svg"),
+    ("06", "Education & Certifications", "foundations and continuous learning", "h-education.svg"),
+    ("07", "GitHub Analytics", "my activity on GitHub", "h-stats.svg"),
+    ("08", "Let's Connect", "always happy to talk tech", "h-connect.svg"),
 ]:
     section(*args)
 
@@ -380,3 +381,66 @@ footer = f"""
 </svg>
 """
 write("footer.svg", footer)
+
+
+# ═════════════════════════════ AWARD ═════════════════════════════
+AWARD_TITLE = "Most Energetic Employee"
+AWARD_ORG = "DigiMabble"
+AWARD_YEAR = "2026"
+
+AW, AH = 1200, 250
+MX, MY = 170, 104  # medal centre
+rnd = random.Random(9)
+sparkles = ""
+for _ in range(14):
+    ang = rnd.uniform(0, 6.283)
+    import math
+    rr = rnd.uniform(92, 128)
+    x, y = MX + math.cos(ang) * rr, MY + math.sin(ang) * rr * 0.85
+    s_ = rnd.uniform(3, 7)
+    col = rnd.choice([LIME, C, V, "#FFFFFF"])
+    d, b = rnd.uniform(1.6, 3.2), rnd.uniform(0, 3)
+    sparkles += (f'<path d="M{x:.1f} {y - s_:.1f} Q{x:.1f} {y:.1f} {x + s_:.1f} {y:.1f} Q{x:.1f} {y:.1f} {x:.1f} {y + s_:.1f} '
+                 f'Q{x:.1f} {y:.1f} {x - s_:.1f} {y:.1f} Q{x:.1f} {y:.1f} {x:.1f} {y - s_:.1f}Z" fill="{col}" opacity="0.2">'
+                 f'<animate attributeName="opacity" values="0.1;1;0.1" dur="{d:.1f}s" begin="-{b:.1f}s" repeatCount="indefinite"/></path>')
+
+award = f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="{AW}" height="{AH}" viewBox="0 0 {AW} {AH}" role="img" aria-label="{AWARD_TITLE} Award, {AWARD_ORG}, {AWARD_YEAR}">
+  <defs>{defs_common()}
+    <clipPath id="c"><rect width="{AW}" height="{AH}" rx="30"/></clipPath>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE58A"/><stop offset="0.5" stop-color="#FFC233"/><stop offset="1" stop-color="#E08A00"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="{LIME}" stop-opacity="0.45"/><stop offset="1" stop-color="{LIME}" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    {canvas(AW, AH, 6)}
+    {tile(24, 24, AW - 48, AH - 48, live=True)}
+
+    <!-- medal -->
+    <circle cx="{MX}" cy="{MY}" r="105" fill="url(#halo)">
+      <animate attributeName="r" values="90;112;90" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    {sparkles}
+    <path d="M{MX - 38} {MY + 40} L{MX - 52} {MY + 104} L{MX - 30} {MY + 92} L{MX - 18} {MY + 112} L{MX - 6} {MY + 52} Z" fill="{V}"/>
+    <path d="M{MX + 38} {MY + 40} L{MX + 52} {MY + 104} L{MX + 30} {MY + 92} L{MX + 18} {MY + 112} L{MX + 6} {MY + 52} Z" fill="{C}"/>
+    <circle cx="{MX}" cy="{MY}" r="62" fill="url(#gold)"/>
+    <circle cx="{MX}" cy="{MY}" r="52" fill="{PANEL}"/>
+    <circle cx="{MX}" cy="{MY}" r="57" fill="none" stroke="#FFF3C4" stroke-width="2" stroke-dasharray="6 8" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="0 {MX} {MY}" to="360 {MX} {MY}" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M{MX + 8} {MY - 34} L{MX - 20} {MY + 6} H{MX - 2} L{MX - 10} {MY + 36} L{MX + 22} {MY - 6} H{MX + 3} Z" fill="{LIME}" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.55;1;1;0.7;1" keyTimes="0;0.08;0.16;0.6;0.66;1" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- copy -->
+    {pulse_dot(338, 82)}
+    {label(352, 86, "AWARD · " + AWARD_YEAR, LIME)}
+    <text x="334" y="146" class="sans" font-size="48" font-weight="800" letter-spacing="-1.2" fill="url(#shimmer)">{AWARD_TITLE}</text>
+    <text x="336" y="184" class="sans" font-size="19" font-weight="600" fill="{MUTED}">Awarded by <tspan fill="url(#vc)" font-weight="800">{AWARD_ORG}</tspan></text>
+    <text x="1144" y="86" text-anchor="end" font-size="34">🏆</text>
+    <rect x="1" y="1" width="{AW - 2}" height="{AH - 2}" rx="30" fill="none" stroke="{LINE}"/>
+  </g>
+</svg>
+"""
+write("award.svg", award)

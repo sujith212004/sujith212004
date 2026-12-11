@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Most Energetic Employee Award, DigiMabble, 2026">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F4F4FA"/><stop offset="0.35" stop-color="#F4F4FA"/>
+      <stop offset="0.5" stop-color="#22D3EE"/><stop offset="0.65" stop-color="#F4F4FA"/><stop offset="1" stop-color="#F4F4FA"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="vc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C5CFF"/><stop offset="0.5" stop-color="#22D3EE"/><stop offset="1" stop-color="#7C5CFF"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;0 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
+    </style>
+    <clipPath id="c"><rect width="1200" height="250" rx="30"/></clipPath>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE58A"/><stop offset="0.5" stop-color="#FFC233"/><stop offset="1" stop-color="#E08A00"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#C6FF4A" stop-opacity="0.45"/><stop offset="1" stop-color="#C6FF4A" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    
+    <rect width="1200" height="250" fill="#08080F"/>
+    <g filter="url(#soft)">
+      <ellipse rx="264" ry="112" fill="#7C5CFF" opacity="0.28">
+        <animate attributeName="cx" values="310;610;310" dur="18s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="50;200;50" dur="22s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse rx="216" ry="100" fill="#22D3EE" opacity="0.16">
+        <animate attributeName="cx" values="1016;776;1016" dur="20s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="225;50;225" dur="17s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+    <rect width="1200" height="250" fill="url(#dots)"/>
+    
+    <g>
+      <rect x="24" y="24" width="1152" height="202" rx="22" fill="#10101B" fill-opacity="0.82" stroke="#24243D"/>
+      <rect x="24" y="24" width="1152" height="202" rx="22" fill="none" stroke="url(#brand)" stroke-width="1.6" stroke-dasharray="596 2112" stroke-linecap="round">
+        <animate attributeName="stroke-dashoffset" values="0;-2708" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- medal -->
+    <circle cx="170" cy="104" r="105" fill="url(#halo)">
+      <animate attributeName="r" values="90;112;90" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M67.4 121.1 Q67.4 124.7 71.0 124.7 Q67.4 124.7 67.4 128.2 Q67.4 124.7 63.8 124.7 Q67.4 124.7 67.4 121.1Z" fill="#C6FF4A" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.1s" begin="-1.4s" repeatCount="indefinite"/></path><path d="M87.7 43.2 Q87.7 49.9 94.4 49.9 Q87.7 49.9 87.7 56.7 Q87.7 49.9 80.9 49.9 Q87.7 49.9 87.7 43.2Z" fill="#C6FF4A" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.8s" begin="-0.5s" repeatCount="indefinite"/></path><path d="M289.1 63.7 Q289.1 68.4 293.8 68.4 Q289.1 68.4 289.1 73.1 Q289.1 68.4 284.4 68.4 Q289.1 68.4 289.1 63.7Z" fill="#22D3EE" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.0s" begin="-0.3s" repeatCount="indefinite"/></path><path d="M44.8 94.5 Q44.8 99.8 50.2 99.8 Q44.8 99.8 44.8 105.2 Q44.8 99.8 39.5 99.8 Q44.8 99.8 44.8 94.5Z" fill="#FFFFFF" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.9s" begin="-2.7s" repeatCount="indefinite"/></path><path d="M256.8 58.9 Q256.8 62.8 260.7 62.8 Q256.8 62.8 256.8 66.7 Q256.8 62.8 252.9 62.8 Q256.8 62.8 256.8 58.9Z" fill="#FFFFFF" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.0s" begin="-2.3s" repeatCount="indefinite"/></path><path d="M260.2 51.9 Q260.2 56.2 264.6 56.2 Q260.2 56.2 260.2 60.6 Q260.2 56.2 255.8 56.2 Q260.2 56.2 260.2 51.9Z" fill="#C6FF4A" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.9s" begin="-2.7s" repeatCount="indefinite"/></path><path d="M238.2 44.6 Q238.2 49.1 242.8 49.1 Q238.2 49.1 238.2 53.6 Q238.2 49.1 233.7 49.1 Q238.2 49.1 238.2 44.6Z" fill="#FFFFFF" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.8s" begin="-0.7s" repeatCount="indefinite"/></path><path d="M159.4 -6.7 Q159.4 0.2 166.2 0.2 Q159.4 0.2 159.4 7.0 Q159.4 0.2 152.5 0.2 Q159.4 0.2 159.4 -6.7Z" fill="#C6FF4A" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.8s" begin="-1.7s" repeatCount="indefinite"/></path><path d="M248.6 49.3 Q248.6 52.4 251.6 52.4 Q248.6 52.4 248.6 55.4 Q248.6 52.4 245.5 52.4 Q248.6 52.4 248.6 49.3Z" fill="#C6FF4A" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.8s" begin="-2.8s" repeatCount="indefinite"/></path><path d="M57.4 98.4 Q57.4 103.5 62.5 103.5 Q57.4 103.5 57.4 108.7 Q57.4 103.5 52.2 103.5 Q57.4 103.5 57.4 98.4Z" fill="#22D3EE" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.3s" begin="-1.2s" repeatCount="indefinite"/></path><path d="M108.6 36.6 Q108.6 42.0 113.9 42.0 Q108.6 42.0 108.6 47.3 Q108.6 42.0 103.3 42.0 Q108.6 42.0 108.6 36.6Z" fill="#22D3EE" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.1s" begin="-2.2s" repeatCount="indefinite"/></path><path d="M268.3 120.4 Q268.3 126.1 274.1 126.1 Q268.3 126.1 268.3 131.9 Q268.3 126.1 262.6 126.1 Q268.3 126.1 268.3 120.4Z" fill="#22D3EE" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.8s" begin="-2.2s" repeatCount="indefinite"/></path><path d="M87.0 61.4 Q87.0 67.9 93.5 67.9 Q87.0 67.9 87.0 74.4 Q87.0 67.9 80.5 67.9 Q87.0 67.9 87.0 61.4Z" fill="#FFFFFF" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.1s" begin="-0.7s" repeatCount="indefinite"/></path><path d="M98.3 48.4 Q98.3 52.9 102.8 52.9 Q98.3 52.9 98.3 57.4 Q98.3 52.9 93.9 52.9 Q98.3 52.9 98.3 48.4Z" fill="#C6FF4A" opacity="0.2"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.0s" begin="-0.3s" repeatCount="indefinite"/></path>
+    <path d="M132 144 L118 208 L140 196 L152 216 L164 156 Z" fill="#7C5CFF"/>
+    <path d="M208 144 L222 208 L200 196 L188 216 L176 156 Z" fill="#22D3EE"/>
+    <circle cx="170" cy="104" r="62" fill="url(#gold)"/>
+    <circle cx="170" cy="104" r="52" fill="#10101B"/>
+    <circle cx="170" cy="104" r="57" fill="none" stroke="#FFF3C4" stroke-width="2" stroke-dasharray="6 8" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="0 170 104" to="360 170 104" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M178 70 L150 110 H168 L160 140 L192 98 H173 Z" fill="#C6FF4A" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.55;1;1;0.7;1" keyTimes="0;0.08;0.16;0.6;0.66;1" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- copy -->
+    <circle cx="338" cy="82" r="4.5" fill="#C6FF4A"/>
+      <circle cx="338" cy="82" r="4.5" fill="none" stroke="#C6FF4A" stroke-width="2">
+        <animate attributeName="r" values="4.5;13.5" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+    <text x="352" y="86" class="mono" font-size="11.5" font-weight="700" letter-spacing="3" fill="#C6FF4A">AWARD · 2026</text>
+    <text x="334" y="146" class="sans" font-size="48" font-weight="800" letter-spacing="-1.2" fill="url(#shimmer)">Most Energetic Employee</text>
+    <text x="336" y="184" class="sans" font-size="19" font-weight="600" fill="#A1A1B5">Awarded by <tspan fill="url(#vc)" font-weight="800">DigiMabble</tspan></text>
+    <text x="1144" y="86" text-anchor="end" font-size="34">🏆</text>
+    <rect x="1" y="1" width="1198" height="248" rx="30" fill="none" stroke="#24243D"/>
+  </g>
+</svg>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Sujith Varghese, Mobile Application Developer at Saveyoo. Flutter, React.js and Node.js."/>
+  <img src="./assets/hero.svg?v=3" width="100%" alt="Sujith Varghese, Mobile Application Developer at Saveyoo. Flutter, React.js and Node.js."/>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 <br/>
 
 <!-- ─────────────────────────── 01 · ABOUT ─────────────────────────── -->
-<img src="./assets/h-about.svg" width="100%" alt="01 About Me"/>
+<img src="./assets/h-about.svg?v=3" width="100%" alt="01 About Me"/>
 
 <table>
 <tr>
@@ -57,10 +57,10 @@ final sujith = Developer(
 </table>
 
 <!-- ─────────────────────────── 02 · EXPERIENCE ─────────────────────────── -->
-<img src="./assets/h-experience.svg" width="100%" alt="02 Experience"/>
+<img src="./assets/h-experience.svg?v=3" width="100%" alt="02 Experience"/>
 
 <p align="center">
-  <img src="./assets/experience.svg?v=2" width="100%" alt="Mobile Application Developer at Saveyoo (current, full-time) and Software Developer at DigiMabble"/>
+  <img src="./assets/experience.svg?v=3" width="100%" alt="Mobile Application Developer at Saveyoo (current, full-time) and Software Developer at DigiMabble"/>
 </p>
 
 <details open>
@@ -87,19 +87,26 @@ final sujith = Developer(
 
 </details>
 
-<!-- ─────────────────────────── 03 · STACK ─────────────────────────── -->
-<img src="./assets/h-stack.svg" width="100%" alt="03 Tech Stack"/>
+<!-- ─────────────────────────── 03 · AWARDS ─────────────────────────── -->
+<img src="./assets/h-awards.svg?v=3" width="100%" alt="03 Awards"/>
 
 <p align="center">
-  <img src="./assets/stack-marquee.svg" width="100%" alt="Flutter, Dart, React.js, Node.js, Express.js, JavaScript, MongoDB, PostgreSQL, MySQL, Firebase, WebRTC, REST APIs, Git, Postman, Android Studio"/>
+  <img src="./assets/award.svg?v=3" width="100%" alt="Most Energetic Employee Award, DigiMabble, 2026"/>
+</p>
+
+<!-- ─────────────────────────── 04 · STACK ─────────────────────────── -->
+<img src="./assets/h-stack.svg?v=3" width="100%" alt="04 Tech Stack"/>
+
+<p align="center">
+  <img src="./assets/stack-marquee.svg?v=3" width="100%" alt="Flutter, Dart, React.js, Node.js, Express.js, JavaScript, MongoDB, PostgreSQL, MySQL, Firebase, WebRTC, REST APIs, Git, Postman, Android Studio"/>
 </p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,react,nodejs,express,js,mongodb,postgres,mysql,firebase,git,postman,androidstudio,vscode&theme=dark&perline=14" alt="Skill icons"/>
 </p>
 
-<!-- ─────────────────────────── 04 · PROJECTS ─────────────────────────── -->
-<img src="./assets/h-projects.svg" width="100%" alt="04 Featured Projects"/>
+<!-- ─────────────────────────── 05 · PROJECTS ─────────────────────────── -->
+<img src="./assets/h-projects.svg?v=3" width="100%" alt="05 Featured Projects"/>
 
 <table>
   <tr>
@@ -128,8 +135,8 @@ final sujith = Developer(
   </tr>
 </table>
 
-<!-- ─────────────────────────── 05 · EDUCATION ─────────────────────────── -->
-<img src="./assets/h-education.svg" width="100%" alt="05 Education and Certifications"/>
+<!-- ─────────────────────────── 06 · EDUCATION ─────────────────────────── -->
+<img src="./assets/h-education.svg?v=3" width="100%" alt="06 Education and Certifications"/>
 
 <table>
 <tr>
@@ -154,20 +161,25 @@ Agni College of Technology, Chennai<br/>
 </tr>
 </table>
 
-<!-- ─────────────────────────── 06 · STATS ─────────────────────────── -->
-<img src="./assets/h-stats.svg" width="100%" alt="06 GitHub Analytics"/>
+<!-- ─────────────────────────── 07 · STATS ─────────────────────────── -->
+<img src="./assets/h-stats.svg?v=3" width="100%" alt="07 GitHub Analytics"/>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sujith212004&show_icons=true&hide_border=true&bg_color=10101B&title_color=7C5CFF&icon_color=22D3EE&text_color=F4F4FA&ring_color=C6FF4A&rank_icon=github&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujith212004&layout=compact&hide_border=true&bg_color=10101B&title_color=7C5CFF&text_color=F4F4FA&langs_count=8" alt="Top languages"/>
+  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details and contributions"/>
+</p>
+
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most-committed languages"/>
+</p>
+
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per language"/>
+  <img width="49%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Most productive time"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sujith212004&hide_border=true&background=10101B&ring=7C5CFF&fire=C6FF4A&currStreakLabel=22D3EE&sideLabels=F4F4FA&dates=A1A1B5&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=24243D" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sujith212004&bg_color=10101B&color=A1A1B5&line=7C5CFF&point=C6FF4A&area=true&area_color=22D3EE&hide_border=true&radius=16" alt="Contribution activity graph"/>
 </p>
 
 <p align="center">
@@ -178,8 +190,8 @@ Agni College of Technology, Chennai<br/>
   </picture>
 </p>
 
-<!-- ─────────────────────────── 07 · CONNECT ─────────────────────────── -->
-<img src="./assets/h-connect.svg" width="100%" alt="07 Let's Connect"/>
+<!-- ─────────────────────────── 08 · CONNECT ─────────────────────────── -->
+<img src="./assets/h-connect.svg?v=3" width="100%" alt="08 Let's Connect"/>
 
 <p align="center">
   Want to talk about Flutter, React.js, Node.js or mobile app development? My inbox is open.
@@ -194,5 +206,5 @@ Agni College of Technology, Chennai<br/>
 <br/>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by"/>
+  <img src="./assets/footer.svg?v=3" width="100%" alt="Thanks for stopping by"/>
 </p>
