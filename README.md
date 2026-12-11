@@ -87,18 +87,6 @@ final sujith = Developer(
 
 </details>
 
-<details>
-<summary><b>MERN Stack Developer Intern · Shristi Innovative</b> &nbsp;<code>Jan 2025 – Mar 2026</code></summary>
-<br/>
-
-- Developed **full-stack web apps** with React.js, Node.js, Express.js and MongoDB Atlas.
-- Designed and integrated **REST APIs** between front end and back end.
-- Created **database models** and application workflows in MongoDB.
-- Took part in **Agile** sprints, code reviews, testing and deployments.
-- Troubleshot issues and improved backend reliability.
-
-</details>
-
 <!-- ─────────────────────────── 03 · STACK ─────────────────────────── -->
 <img src="./assets/h-stack.svg" width="100%" alt="03 Tech Stack"/>
 
