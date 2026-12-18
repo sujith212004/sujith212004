@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sujithvarghese"><img src="https://img.shields.io/badge/LinkedIn-10101B?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/></a>
+  <a href="www.linkedin.com/in/sujith-varghese10"><img src="https://img.shields.io/badge/LinkedIn-10101B?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/></a>
   <a href="mailto:sujithvarghese2004@gmail.com"><img src="https://img.shields.io/badge/Email-10101B?style=for-the-badge&logo=gmail&logoColor=7C5CFF" alt="Email"/></a>
   <a href="https://github.com/sujith212004?tab=repositories"><img src="https://img.shields.io/badge/Repositories-10101B?style=for-the-badge&logo=github&logoColor=C6FF4A" alt="Repositories"/></a>
   <img src="https://komarev.com/ghpvc/?username=sujith212004&style=for-the-badge&color=7C5CFF&labelColor=10101B&label=PROFILE+VIEWS" alt="Profile views"/>
